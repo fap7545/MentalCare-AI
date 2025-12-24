@@ -1,0 +1,600 @@
+                <div class="question-group" style="--index: 1">
+                    <label class="question-label">1. Seberapa sering Anda mengalami kesulitan tidur atau tidur berlebihan?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="sleep_quality" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="sleep_quality" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="sleep_quality" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="sleep_quality" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="sleep_quality" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="sleep_quality" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 2">
+                    <label class="question-label">2. Apakah Anda mengalami perubahan nafsu makan yang signifikan?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="appetite_change" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="appetite_change" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="appetite_change" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="appetite_change" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="appetite_change" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="appetite_change" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 3">
+                    <label class="question-label">3. Seberapa sering Anda merasa kekurangan energi atau mudah lelah?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="energy_level" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="energy_level" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="energy_level" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="energy_level" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="energy_level" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="energy_level" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 4">
+                    <label class="question-label">4. Apakah Anda kesulitan berkonsentrasi atau membuat keputusan?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="concentration" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="concentration" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="concentration" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="concentration" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="concentration" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="concentration" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 5">
+                    <label class="question-label">5. Seberapa sering Anda menarik diri dari interaksi sosial?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="social_withdrawal" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="social_withdrawal" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="social_withdrawal" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="social_withdrawal" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="social_withdrawal" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="social_withdrawal" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 6">
+                    <label class="question-label">6. Apakah Anda mengalami perubahan suasana hati yang drastis?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="mood_swings" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="mood_swings" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="mood_swings" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="mood_swings" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="mood_swings" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="mood_swings" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 7">
+                    <label class="question-label">7. Seberapa sering Anda merasa cemas atau khawatir berlebihan?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="worry_frequency" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="worry_frequency" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="worry_frequency" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="worry_frequency" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="worry_frequency" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="worry_frequency" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 8">
+                    <label class="question-label">8. Apakah Anda merasa gelisah atau tidak bisa diam?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="restlessness" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="restlessness" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="restlessness" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="restlessness" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="restlessness" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="restlessness" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 9">
+                    <label class="question-label">9. Seberapa sering Anda merasa mudah marah atau tersinggung?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="irritability" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="irritability" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="irritability" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="irritability" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="irritability" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="irritability" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 10">
+                    <label class="question-label">10. Apakah Anda mengalami gejala fisik seperti sakit kepala atau sakit perut?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="physical_symptoms" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="physical_symptoms" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="physical_symptoms" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="physical_symptoms" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="physical_symptoms" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="physical_symptoms" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 11">
+                    <label class="question-label">11. Seberapa sering performa kerja/studi Anda menurun?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="work_performance" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="work_performance" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="work_performance" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="work_performance" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="work_performance" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="work_performance" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 12">
+                    <label class="question-label">12. Apakah hubungan Anda dengan orang lain terganggu?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="relationship_quality" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="relationship_quality" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="relationship_quality" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="relationship_quality" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="relationship_quality" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="relationship_quality" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 13">
+                    <label class="question-label">13. Seberapa sering Anda merasa rendah diri atau tidak berharga?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="self_esteem" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="self_esteem" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="self_esteem" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="self_esteem" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="self_esteem" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="self_esteem" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 14">
+                    <label class="question-label">14. Apakah Anda merasa putus asa tentang masa depan?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="hopelessness" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="hopelessness" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="hopelessness" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="hopelessness" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="hopelessness" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="hopelessness" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 15">
+                    <label class="question-label">15. Seberapa sering Anda mengalami serangan panik atau kecemasan akut?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="panic_attacks" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="panic_attacks" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="panic_attacks" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="panic_attacks" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="panic_attacks" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="panic_attacks" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 16">
+                    <label class="question-label">16. Apakah Anda memiliki pikiran obsesif yang mengganggu?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="obsessive_thoughts" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="obsessive_thoughts" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="obsessive_thoughts" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="obsessive_thoughts" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="obsessive_thoughts" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="obsessive_thoughts" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 17">
+                    <label class="question-label">17. Seberapa sering Anda merasa lelah meskipun sudah beristirahat?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="fatigue" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="fatigue" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="fatigue" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="fatigue" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="fatigue" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="fatigue" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 18">
+                    <label class="question-label">18. Apakah Anda mengalami ketegangan otot atau nyeri tubuh?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="muscle_tension" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="muscle_tension" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="muscle_tension" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="muscle_tension" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="muscle_tension" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="muscle_tension" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 19">
+                    <label class="question-label">19. Seberapa sering Anda mengalami kesulitan bernapas atau sesak napas?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="breathing_difficulty" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="breathing_difficulty" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="breathing_difficulty" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="breathing_difficulty" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="breathing_difficulty" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="breathing_difficulty" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="question-group" style="--index: 20">
+                    <label class="question-label">20. Apakah Anda merasakan jantung berdebar-debar atau detak jantung tidak teratur?</label>
+                    <div class="options-grid">
+                        <label class="option-card">
+                            <input type="radio" name="heart_palpitations" value="0" required>
+                            <span class="option-label">Tidak Pernah</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="heart_palpitations" value="1" required>
+                            <span class="option-label">Jarang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="heart_palpitations" value="2" required>
+                            <span class="option-label">Kadang-kadang</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="heart_palpitations" value="3" required>
+                            <span class="option-label">Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="heart_palpitations" value="4" required>
+                            <span class="option-label">Sangat Sering</span>
+                        </label>
+                        <label class="option-card">
+                            <input type="radio" name="heart_palpitations" value="5" required>
+                            <span class="option-label">Selalu</span>
+                        </label>
+                    </div>
+                </div>
+                
